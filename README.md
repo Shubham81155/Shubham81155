@@ -1,147 +1,117 @@
 # Hi 👋, I'm Shubham Pandey
 
-### MCA Student | Aspiring Data Engineer | Azure • SQL • Python • PySpark
+### AI/ML + Three.js | Interactive 3D, on-device AI and LLM apps
 
 <p align="center">
-  <a href="https://linkedin.com/in/shubhampandey27" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:shubham81155@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
----
-
-## 🎓 About Me
-
-* 🎓 MCA Student at Jain (Deemed-to-be University), Bengaluru
-* 💻 Software Intern at IFQM
-* ☁️ Aspiring Data Engineer with hands-on experience in Azure Data Services
-* 📊 Skilled in SQL, Python, PySpark, Data Warehousing, ETL/ELT Pipelines, and Power BI
-* 🚀 Passionate about building scalable data platforms and transforming raw data into actionable insights
-* 🌱 Currently exploring advanced Azure Data Engineering and Lakehouse Architecture
-
----
-
-## 🛠️ Technical Skills
-
-### Cloud & Data Engineering
-
-![Azure Data Factory](https://img.shields.io/badge/Azure_Data_Factory-0078D4?style=for-the-badge\&logo=microsoftazure\&logoColor=white)
-![Azure Databricks](https://img.shields.io/badge/Azure_Databricks-FF3621?style=for-the-badge\&logo=databricks\&logoColor=white)
-![Azure Data Lake](https://img.shields.io/badge/Azure_Data_Lake-0078D4?style=for-the-badge\&logo=microsoftazure\&logoColor=white)
-![Azure Synapse](https://img.shields.io/badge/Azure_Synapse-0078D4?style=for-the-badge\&logo=microsoftazure\&logoColor=white)
-
-### Programming & Databases
-
-![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge\&logo=postgresql\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge\&logo=python\&logoColor=ffdd54)
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge\&logo=apachespark\&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
-
-### Analytics & BI
-
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoft-excel\&logoColor=white)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge\&logo=github\&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visual-studio-code\&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-FA0F00?style=for-the-badge\&logo=jupyter\&logoColor=white)
-
----
-
-## 🚀 Featured Projects
-
-### 🏥 Healthcare Revenue Cycle Management (RCM) Data Platform
-
-**Tech Stack:** Azure Data Factory, Azure Databricks, ADLS Gen2, Delta Lake, Azure SQL
-
-* Built an end-to-end healthcare data platform integrating databases, APIs, and flat files.
-* Implemented Medallion Architecture (Bronze, Silver, Gold) for scalable data processing.
-* Developed metadata-driven ingestion pipelines and incremental loading frameworks.
-* Designed dimensional models to support healthcare analytics and reporting.
-
----
-
-### ☁️ Azure End-to-End ELT Pipeline
-
-**Tech Stack:** Azure Data Factory, ADLS Gen2, Databricks, Synapse Analytics, Power BI
-
-* Developed an end-to-end ELT pipeline to ingest and process data from REST APIs.
-* Performed large-scale transformations using Databricks and PySpark.
-* Created Bronze, Silver, and Gold layers for structured analytics.
-* Implemented monitoring, logging, and data quality validation processes.
-
----
-
-### 🎵 Spotify Data Engineering Pipeline
-
-**Tech Stack:** Azure Data Factory, Azure Data Lake, Databricks, Power BI
-
-* Automated extraction of Spotify API data into Azure Data Lake.
-* Developed transformation workflows using PySpark and Databricks.
-* Created analytics-ready datasets for reporting and dashboarding.
-* Generated insights into music and user engagement trends.
-
----
-
-### 🏗️ Enterprise Data Warehouse & Analytics Solution
-
-**Tech Stack:** SQL Server, ETL, Data Modeling, Power BI
-
-* Designed a modern data warehouse using Medallion Architecture.
-* Integrated CRM and ERP datasets through ETL pipelines.
-* Built fact and dimension tables using Star Schema modeling.
-* Developed analytical reports for customer behavior, sales trends, and product performance.
-
----
-
-## 💼 Experience
-
-### Software Development Intern | Sarvottam
-
-**June 2026 – Present**
-
-* Contributing to the development of a Quality Control Management System (QCMS).
-* Working on database integration, testing, debugging, and system validation activities.
-* Collaborating with teams to improve data management and application workflows.
-
----
-
-## 📚 Currently Learning
-
-* Advanced Azure Data Engineering
-* Databricks & Delta Lake
-* Data Warehouse Design
-* Apache Spark Optimization
-* Cloud Analytics Architecture
-
----
-
-## 📊 GitHub Stats
-
-<p
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Shubham81155&theme=tokyonight" />
+  <a href="https://portfolioshubhampandey.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/shubhampandey27"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:shubham81155@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Shubham81155&theme=tokyonight" />
+  <a href="https://github.com/Shubham81155/3D-animated-room"><img alt="A voxel room swirling from a Minecraft world into a medieval one" src="https://raw.githubusercontent.com/Shubham81155/3D-animated-room/HEAD/docs/screenshots/vortex.jpg" width="80%" /></a>
 </p>
 
----
+## About me
 
-## 🌐 Connect With Me
+- 🧊 I build 3D browser experiences with Three.js and connect them to AI models that run locally: speech, depth estimation and small language models
+- 💻 Software Development Intern at IFQM (June 2026 – Present)
+- 🎓 MCA student at Jain (Deemed-to-be University), Bengaluru; BCA in Data Science from Acharya Institutes
+- ☁️ I also build data pipelines with Azure, Databricks and PySpark
 
-* 💼 LinkedIn: https://linkedin.com/in/shubhampandey27
-* 📧 Email: [shubham81155@gmail.com](mailto:shubham81155@gmail.com)
-* 💻 GitHub: https://github.com/Shubham81155
+## Featured: AI + Three.js
 
----
+### 🪐 [Gamma: a 3D explainer you can talk to](https://github.com/Shubham81155/Gamma-explainer)
 
-⭐ *Always interested in learning new technologies, contributing to impactful projects, and building scalable data solutions.*
+**Three.js · Vite · WebXR · Python · Whisper (ONNX Runtime) · Ollama · Piper**
+
+| | |
+|---|---|
+| ![The CPU topic running an instruction, with every part labelled](https://raw.githubusercontent.com/Shubham81155/Gamma-explainer/HEAD/docs/screenshots/cpu-instruction.webp) | ![The Solar System with labelled planets on their orbits](https://raw.githubusercontent.com/Shubham81155/Gamma-explainer/HEAD/docs/screenshots/solar-system.webp) |
+
+- Teaches the Solar System and the CPU in 3D, guided by a voice assistant that runs entirely on your own machine
+- Voice pipeline: Whisper speech-to-text, scripted lesson rules, a local LLM (`qwen2.5:1.5b`) and Piper text-to-speech
+- Retrieval over NASA and Wikipedia passages using MiniLM embeddings, with sources shown and answers checked against the retrieved text
+- CPU scene with 74 tappable parts in eight layers, plus a Build a PC mode
+- WebXR mode for placing the solar system on a real surface from Android Chrome
+
+### 🌀 [Animated Room](https://github.com/Shubham81155/3D-animated-room)
+
+**Three.js · Transformers.js · Depth Anything V2 · WebGPU / WASM · Vosk**
+
+| | |
+|---|---|
+| ![Cyberpunk world with a glowing pink silhouette](https://raw.githubusercontent.com/Shubham81155/3D-animated-room/HEAD/docs/screenshots/cyberpunk.jpg) | ![Ocean world with voxel waves under a setting sun](https://raw.githubusercontent.com/Shubham81155/3D-animated-room/HEAD/docs/screenshots/ocean.jpg) |
+
+- Morphs a voxel room between Minecraft, medieval, cyberpunk and ocean worlds, drawn as one `InstancedMesh` of 12,000 voxels
+- Camera mode maps your real room into voxels with an in-browser depth model, using WebGPU with a WASM fallback
+- On-device voice commands switch worlds; camera and microphone data never leave the browser
+
+### 🚀 [Hands-on Lessons](https://github.com/Shubham81155/hands-on-lessons)
+
+**Three.js · JavaScript · gpt-tokenizer**
+
+| | |
+|---|---|
+| ![A sentence cut into GPT-4 tokens](https://raw.githubusercontent.com/Shubham81155/hands-on-lessons/HEAD/docs/screenshots/tokenization-try.jpg) | ![A rocket firing its engine above a landing pad](https://raw.githubusercontent.com/Shubham81155/hands-on-lessons/HEAD/docs/screenshots/motion-rocket.jpg) |
+
+- Four interactive 3D lessons: how AI reads words, laws of motion, thermodynamics and Fibonacci
+- The AI lesson covers tokens and byte pair encoding, and splits your own sentence into GPT-4 tokens
+- The two physics lessons have 13 slides each, with predictions to make and stars to win
+
+## More AI/ML
+
+| Project | What it does | Built with |
+|---|---|---|
+| [Code Builder](https://github.com/Shubham81155/Code_builder) | Planner, architect and coder agents turn a plain-language request into a project, file by file | LangGraph, LangChain, Groq |
+| [AI Chatbot](https://github.com/Shubham81155/Chatbot) | One chat interface over a local model, OpenAI, Grok or Gemini | FastAPI, Transformers, PyTorch |
+| [Crop Yield Prediction](https://github.com/Shubham81155/Croper) | Predicts yield from soil, weather and farming inputs (R² 0.85 in the notebook) | scikit-learn, Streamlit |
+| [ML notebooks](https://github.com/Shubham81155/AIGS_Internship) | Classification, regression, clustering, PCA and t-SNE from the Edunet internship | scikit-learn, Jupyter |
+
+## Data engineering
+
+| Project | Built with |
+|---|---|
+| [E-Commerce Data Platform](https://github.com/Shubham81155/E-Commerce-Data-Engineering-Platform) | Azure Data Factory, Databricks, Delta Lake, Terraform |
+| [Healthcare RCM Platform](https://github.com/Shubham81155/healthcare-rcm-data-engineering-platform) | Azure Data Factory, Databricks, Delta Lake, Azure SQL |
+| [Uber Ride Data Pipeline](https://github.com/Shubham81155/Uber-Real-Time-Data-Engineering-Pipeline) | Python, Databricks notebooks |
+| [Spotify Pipeline on Azure](https://github.com/Shubham81155/Spotify-Data-Engineering-Pipeline-on-Azure) | Databricks, SQL, CDC |
+| [Modern Data Warehouse](https://github.com/Shubham81155/Modern-Data-Warehouse-Analytics-Solution) | SQL Server, T-SQL |
+
+## Tech stack
+
+**3D and web**
+
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+![WebXR](https://img.shields.io/badge/WebXR-5A29E4?style=for-the-badge)
+![WebGPU](https://img.shields.io/badge/WebGPU-005A9C?style=for-the-badge&logo=webgpu&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+**AI/ML**
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+
+**Data**
+
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge)
+
+## GitHub stats
+
+<p align="center">
+  <img alt="Repositories per language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Shubham81155&theme=tokyonight" />
+</p>
+<p align="center">
+  <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=Shubham81155&theme=tokyonight" />
+</p>
