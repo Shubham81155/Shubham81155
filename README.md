@@ -15,7 +15,7 @@
 ## About me
 
 - 🧊 I build 3D browser experiences with Three.js and connect them to AI models that run locally: speech, depth estimation and small language models
-- 💻 Software Development Intern at IFQM (June 2026 – Present)
+- 💻 Software Development Intern at IFQM (September 2026 – Present)
 - 🎓 MCA student at Jain (Deemed-to-be University), Bengaluru; BCA in Data Science from Acharya Institutes
 - ☁️ I also build data pipelines with Azure, Databricks and PySpark
 
