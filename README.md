@@ -27,7 +27,7 @@
 
 | | |
 |---|---|
-| ![The CPU topic running an instruction, with every part labelled](https://raw.githubusercontent.com/Shubham81155/Gamma-explainer/HEAD/docs/screenshots/cpu-instruction.webp) | ![The Solar System with labelled planets on their orbits](https://raw.githubusercontent.com/Shubham81155/Gamma-explainer/HEAD/docs/screenshots/solar-system.webp) |
+| ![The CPU topic running an instruction, with the die exposed and every part labelled](https://raw.githubusercontent.com/Shubham81155/Gamma-explainer/HEAD/docs/screenshots/cpu-running-instruction.webp) | ![The Solar System with labelled planets, the asteroid belt and the Milky Way](https://raw.githubusercontent.com/Shubham81155/Gamma-explainer/HEAD/docs/screenshots/solar-system-overview.webp) |
 
 - Teaches the Solar System and the CPU in 3D, guided by a voice assistant that runs entirely on your own machine
 - Voice pipeline: Whisper speech-to-text, scripted lesson rules, a local LLM (`qwen2.5:1.5b`) and Piper text-to-speech
@@ -41,7 +41,7 @@
 
 | | |
 |---|---|
-| ![Cyberpunk world with a glowing pink silhouette](https://raw.githubusercontent.com/Shubham81155/3D-animated-room/HEAD/docs/screenshots/cyberpunk.jpg) | ![Ocean world with voxel waves under a setting sun](https://raw.githubusercontent.com/Shubham81155/3D-animated-room/HEAD/docs/screenshots/ocean.jpg) |
+| ![Cyberpunk world: rainy neon city behind a glowing cat, mirrored in a wet floor](https://raw.githubusercontent.com/Shubham81155/3D-animated-room/HEAD/docs/screenshots/cyberpunk.jpg) | ![Ocean world: rolling reflective water, a buoy and a setting sun](https://raw.githubusercontent.com/Shubham81155/3D-animated-room/HEAD/docs/screenshots/ocean.jpg) |
 
 - Morphs a voxel room between Minecraft, medieval, cyberpunk and ocean worlds, drawn as one `InstancedMesh` of 12,000 voxels
 - Camera mode maps your real room into voxels with an in-browser depth model, using WebGPU with a WASM fallback
@@ -60,6 +60,10 @@
 - The two physics lessons have 13 slides each, with predictions to make and stars to win
 
 ## More AI/ML
+
+| Code Builder | AI Chatbot |
+|---|---|
+| ![Code Builder web page: file list, code editor, and a live preview of a generated tic-tac-toe game](https://raw.githubusercontent.com/Shubham81155/Code_builder/HEAD/resources/web_editor.png) | ![A chat showing a Python function in a code block, with saved chats in the sidebar](https://raw.githubusercontent.com/Shubham81155/Chatbot/HEAD/docs/screenshots/chat.png) |
 
 | Project | What it does | Built with |
 |---|---|---|
